@@ -1,5 +1,11 @@
 # Stethoscope
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-stethoscope — Diagnose machines by their sound." width="100%">
+</p>
+<!-- visual:end -->
+
 Listen to a machine, keep its baseline, and see what changed — with the finding **named** and its frequency
 shown. **It is not a medical device and it does not diagnose.**
 
