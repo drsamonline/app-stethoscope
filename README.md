@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-stethoscope — Diagnose machines by their sound." width="100%">
+  <img src="assets/readme/card.svg" alt="app-stethoscope: Diagnose machines by their sound." width="100%">
 </p>
 <!-- visual:end -->
 
