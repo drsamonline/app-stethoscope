@@ -61,6 +61,12 @@ node tests/ui-tests.js        # the page in jsdom — 18 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+69 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, all red: the score ignoring the spectrum (2 failures), a finding never
 named (crash), the disclaimer dropped (crash), a broken history starting empty (4), the trend dropping a
 point (3), and a too-short recording accepted (1).
